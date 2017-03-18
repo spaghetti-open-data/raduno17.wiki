@@ -13,12 +13,13 @@ Precondizione: essere iscritti a GitHub. Se non si è iscritti, è necessario [c
 ## Come proporre una sessione
 
 [TODO]
-1. creare [una nuova issue all'interno del raduno](https://github.com/spaghetti-open-data/raduno17/issues/new?title=%5Bnuova%20sessione%5D); 
-1. inserire una descrizione della sessione più completa possibile; 
-1. inserire due tag obbligatori alla richiesta: - propostaSessione e uno a scelta a seconda della giornata in cui inserire la sessione
-   - UnConference per il pomeriggio del venerdì 2 giugno;
-   - CivicHackathon per la giornata di sabato 3 giugno;
-   - FormAzione per la giornata di domenica 4 giugno.
+1. creare [una nuova issue all'interno del raduno](https://github.com/spaghetti-open-data/raduno17/issues/new?title=%5Bnuova%20sessione%5D), completando il titolo come si desidera; 
+1. aggiungere una descrizione della sessione più completa possibile, descrivendo quello che si desidera fare; 
+1. inserire due tag obbligatori per aiutarci nella gestione delle richieste: - **propostaSessione** e uno a scelta a seconda della giornata in cui inserire la sessione
+   - **UnConference** per il pomeriggio del venerdì 2 giugno;
+   - **CivicHackathon** per la giornata di sabato 3 giugno;
+   - **FormAzione** per la giornata di domenica 4 giugno.
+
 
 
 
