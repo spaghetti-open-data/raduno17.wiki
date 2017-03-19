@@ -2,7 +2,7 @@ Precondizione: essere iscritti a GitHub. Se non si è iscritti, è necessario [c
 
 ## Iscriversi al raduno
 
-1. Chiedere di essere iscritti al team dell'organizzazione "[Spaghetti Open Data](https://github.com/spaghetti-open-data)";
+1. Chiedere di essere iscritti al team dell'organizzazione "[Spaghetti Open Data](https://github.com/spaghetti-open-data)"; [DOMANDA: per scrivere nel wiki è necessario?]
 1. Inserire il proprio nome e cognome in coda alla lista dei partecipanti [nella pagina dedicata del wiki](https://github.com/spaghetti-open-data/raduno17/wiki/Chi-ci-sarà-alla-OpenDataFest) del raduno. Se non lo hai mai fatto, ecco come fare [TODO].;
 
 
@@ -11,10 +11,10 @@ Precondizione: essere iscritti a GitHub. Se non si è iscritti, è necessario [c
 [TODO]
 **Programma in costruzione**
 Nella fase di raccolta delle sessioni è necessario contare i potenziali partecipanti alle singole sessioni.
+In questa fase per iscriversi alle singole sessioni, è sufficiente inserire un commento alla issue dove viene proposta la sessione a cui si è interessati.
 
-[TODO]
-
-Solo le sessioni confermate una volta chiuso il programma del raduno avranno un repository dedicato per agevolare il lavoro e salvare i materiali fin da subito. 
+**Programma confermato**
+Solo le sessioni confermate una volta chiuso il programma del raduno avranno un repository dedicato per agevolare il lavoro e salvare i materiali fin da subito. A questo punto è sufficiente iscriversi al repository dedicato alla sessione. [TODO - come fare]
 
 ## Come proporre una sessione
 
