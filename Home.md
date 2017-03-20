@@ -1,5 +1,8 @@
-Welcome to the raduno17 wiki!
+## Come iscriversi
 
-- venerdì;
-- sabato;
-- [domenica](domenica).
+
+## Il programma del raduno
+
+- venerdì 2 giugno;
+- sabato 3 giugno;
+- [domenica 4 giugno](domenica).
