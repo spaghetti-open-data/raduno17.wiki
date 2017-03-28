@@ -1,8 +1,9 @@
 ## **Intro**
 
 OpenDataFest si svolgerà in prevalenza presso due sedi principali della città di Caltanissetta. 
-Entrambe le sedi sono collegate al capolinea delle autolinee provenienti da tutta la Sicilia. 
-La sede inaugurale, dove ci si intratterrà la mattina del 2 giugno, è il [Centro culturale polivalente "M. Abbate"](https://www.comune.caltanissetta.it/ufficio-cultura/centro-culturale-polivalente-michele-abbate.html), l'altra è il [CEFPAS](http://www.cefpas.it), dove si terranno tutte le altre attività in programma e dove sarà possibile anche pernottare. Per altre possibilità di pernottamento indichiamo, poi, alcuni b&b localizzati soprattutto in centro storico.
+Entrambe le sedi sono servite dalle linee del trasporto pubblico locale che le collega al capolinea delle autolinee provenienti da tutta la Sicilia. 
+La sede inaugurale prevista, dove ci si intratterrà la mattina del 2 giugno, è il [Centro culturale polivalente "M. Abbate"](https://www.comune.caltanissetta.it/ufficio-cultura/centro-culturale-polivalente-michele-abbate.html). L'altra sede è presso il [CEFPAS](http://www.cefpas.it), dove si terranno tutte le altre attività in programma e dove sarà possibile anche pernottare. 
+Per altre possibilità di pernottamento indichiamo, poi, alcune sistemazioni localizzate soprattutto in centro storico.
 
 La città è piccola e tutto è a portata di mano. Le serate di giugno si trascorrono in strada e per localini, prevalentemente in centro storico.
 
@@ -13,7 +14,7 @@ Località molto gradevoli e raggiungibili entro i 40/50min di auto/pullman sono 
 
 ## **Come arrivare**
 
-Per chi arriva da fuori Sicilia, la migliore combinazione prezzo/durata/comodità si trova generalmente atterrando a Catania. E' possibile comunque utilizzare gli aeroporti di Palermo e, ultimamente, Comiso (da cui, però, non siamo ancora in grado di fornire indicazioni relative ai mezzi per Caltanissetta).
+Per chi arriva da fuori Sicilia, la migliore combinazione prezzo/durata/comodità si trova generalmente atterrando a Catania. E' possibile comunque utilizzare gli aeroporti di Palermo e, ultimamente, Comiso (le cui possibilità di collegamento diretto con Caltanissetta, però, non conosciamo ancora).
 
 Da Catania
 
