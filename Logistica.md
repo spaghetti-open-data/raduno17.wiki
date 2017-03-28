@@ -2,6 +2,7 @@
 
 OpenDataFest si svolgerà in prevalenza presso due sedi principali della città di Caltanissetta. 
 Entrambe le sedi sono servite dalle linee del trasporto pubblico locale che le collega al capolinea delle autolinee provenienti da tutta la Sicilia. 
+
 La sede inaugurale prevista, dove ci si intratterrà la mattina del 2 giugno, è il [Centro culturale polivalente "M. Abbate"](https://www.comune.caltanissetta.it/ufficio-cultura/centro-culturale-polivalente-michele-abbate.html). L'altra sede è presso il [CEFPAS](http://www.cefpas.it), dove si terranno tutte le altre attività in programma e dove sarà possibile anche pernottare. 
 Per altre possibilità di pernottamento indichiamo, poi, alcune sistemazioni localizzate soprattutto in centro storico.
 
