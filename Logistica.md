@@ -17,24 +17,25 @@ Località molto gradevoli e raggiungibili entro i 40/50min di auto/pullman sono 
 
 Per chi arriva da fuori Sicilia, la migliore combinazione prezzo/durata/comodità si trova generalmente atterrando a Catania. E' possibile comunque utilizzare gli aeroporti di Palermo e, ultimamente, Comiso (le cui possibilità di collegamento diretto con Caltanissetta, però, non conosciamo ancora).
 
-Da Catania
+_Da Catania_
 
 Caltanissetta dista dall'aeroporto di Catania quasi 100 km, percorribili in
--	circa 1h e 30’ con gli autobus della SAIS http://saistrasporti.it/orari.aspx?l1=253&l2=53&b=1
- che partono ogni ora circa dalla fermata posta a venti metri circa da dall'uscita dell’aeroporto;
 -	circa  1 ora di autostrada, noleggiando un auto
+-	circa 1h 30’ con gli autobus della compagnia SAIS che partono dalla fermata posta a venti metri dall'uscita dell’aeroporto. ([Qui gli orari di partenza](http://saistrasporti.it/orari.aspx?l1=253&l2=53&b=1));
 
 
-Da Palermo
+
+_Da Palermo_
 
 L'aeroporto di Palermo dista circa 160 km, percorribili in
--	circa 2h di A19 con gli autobus della …
--	circa 2h di A19, noleggiando un auto
+-	circa 2h, noleggiando un'[auto in aeroporto](http://www.aeroporto.net/palermo/come-arrivare-a-palermo.asp) 
+-	da 2h a 3h utilizzando l'autobus. Non ci sono corse dirette per Caltanissetta, ma bisognerà prima giungere alla Stazione Centrale di Palermo tramite la compagnia di autolinee Prestia e Comandè ([qui le info](http://www.prestiaecomande.it/plugins/tratte_1_0/pdf-prestia/5.pdf)) e da lì prenderne uno della compagnia SAIS [per giungere a Caltanissetta](http://www.saistrasporti.it/orari.aspx?l1=54&l2=53&b=1) dopo circa 1h 30'di A19.
+	
 
 
-Da Comiso
+_Da Comiso_
 
-...
+Circa 1h 45', noleggiando un'[auto in aeroporto](http://www.aeroportodicomiso.eu/it/come-arrivare-it/noleggio-auto-it)
 
 ## **Dove dormire**
 
