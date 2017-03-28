@@ -36,7 +36,21 @@ Da Comiso
 
 ## **Dove dormire**
 
-Per i pernottamenti, segnaliamo alcuni b&b (parte di questi hanno proposto offerte in convenzione per tutta la durata di OpenDataFest) e le possibilità offerte dalla sede del CEFPAS, dove si svolgeranno prevalentemente le attività:
+Per i pernottamenti, segnaliamo alcune possibili sistemazioni (parte di questi operatori hanno proposto offerte in convenzione per tutta la durata di OpenDataFest) e le possibilità offerte dalla sede del CEFPAS, dove si svolgeranno prevalentemente le attività:
+
+[B&B A casa di amici](http://beb-acasadiamici.it/)
+Via Luisa Moncada, 18 - 93100 | 
+37.490811 14.051044	
+
+- singola > 1 notte = € 39 | 3 notti=€ 37
+- doppia > 1 notte = € 59 | 3 notti=€ 57
+
+[Hotel Antichi Ricordi](http://www.antichiricordi.com)
+Via Villaglori, 5 - 93100 (_in centro storico_) | 
+37.487696 14.061979	
+
+- singola > 1 notte = € ... | 3 notti=€ ...
+- doppia > 1 notte = € ... | 3 notti=€ ...
 
 [B&B Palazzo Cosentino](http://www.palazzocosentino.it)
 Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) | 
@@ -46,6 +60,11 @@ Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) |
 - matrimoniale uso doppia > 1 notte = € 60 | 3 notti=€ 150
 - matrimoniale uso tripla (lettino o divano letto) > 1 notte = € 80 | 3 notti= € 210
 
+[B&B Palazzo Ajala](http://www.palazzoajala.it/) 
+Corso Umberto I, 229 - 93100 (_in centro storico_)| 
+37,488235 14,062756
+
+
 [B&B Thule](http://www.bbthule.com/)
 Piazza Marconi, 9 - 93100 (_in centro storico_) |
 37.489715 14.059991
@@ -53,17 +72,6 @@ Piazza Marconi, 9 - 93100 (_in centro storico_) |
 - singola > 1 notte = € 50 | 3 notti=€ 60
 - doppia > 1 notte = € 40 | 3 notti=€ 50
 - quadrupla > 1 notte = € 90 | 3 notti=€ 80
-
-[B&B A casa di amici](http://beb-acasadiamici.it/)
-Via Luisa Moncada, 18 - 93100 | 
-37.490811 14.051044	
-
-- singola > 1 notte = € 39 | 3 notti=€ 37
-- doppia > 1 notte = € 59 | 3 notti=€ 57
-
-[B&B Palazzo Ajala](http://www.palazzoajala.it/) 
-Corso Umberto I, 229 - 93100 (_in centro storico_)| 
-37,488235 14,062756
 
 [B&B Villa Fiocchi](http://www.villa-fiocchi.it/)
 	
