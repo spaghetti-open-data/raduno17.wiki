@@ -6,7 +6,7 @@ La sede inaugurale, dove ci si intratterrà la mattina del 2 giugno, è il [Cent
 
 La città è piccola e tutto è a portata di mano. Le serate di giugno si trascorrono in strada e per localini, prevalentemente in centro storico.
 
-Località molto gradevoli e raggiungibili entro i 40/50min di auto/pullman: Valle dei templi, Scala dei turchi, Cefalù, paesi delle Madonie, Villa del Casale (Piazza Armerina).
+Località molto gradevoli e raggiungibili entro i 40/50min di auto/pullman sono sicuramente la Valle dei templi, la Scala dei turchi, Cefalù, paesi delle Madonie, la Villa del Casale (Piazza Armerina).
 
 
 
@@ -36,13 +36,55 @@ Da Comiso
 
 ## **Dove dormire**
 
-Di seguito alcune indicazioni per i pernottamenti,
+Per i pernottamenti, segnaliamo alcuni b&b (parte di questi hanno proposto offerte in convenzione per tutta la durata di OpenDataFest) e le possibilità offerte dalla sede del CEFPAS, dove si svolgeranno prevalentemente le attività:
 
-...
+[B&B Palazzo Cosentino](http://www.palazzocosentino.it)
+Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) | 
+37.4905961,14.058019
+
+- matrimoniale uso singola > 1 notte = € 35 | 3 notti=€ 30
+- matrimoniale uso doppia > 1 notte = € 60 | 3 notti=€ 150
+- matrimoniale uso tripla (lettino o divano letto) > 1 notte = € 80 | 3 notti= € 210
+
+[B&B Thule](http://www.bbthule.com/)
+Piazza Marconi, 9 - 93100 (_in centro storico_) |
+37.489715 14.059991
+
+- singola > 1 notte = € 50 | 3 notti=€ 60
+- doppia > 1 notte = € 40 | 3 notti=€ 50
+- quadrupla > 1 notte = € 90 | 3 notti=€ 80
+
+[B&B A casa di amici](http://beb-acasadiamici.it/)
+Via Luisa Moncada, 18 - 93100 | 
+37.490811 14.051044	
+
+- singola > 1 notte = € 39 | 3 notti=€ 37
+- doppia > 1 notte = € 59 | 3 notti=€ 57
+
+[B&B Palazzo Ajala](http://www.palazzoajala.it/) 
+Corso Umberto I, 229 - 93100 (_in centro storico_)| 
+37,488235 14,062756
+
+[B&B Villa Fiocchi](http://www.villa-fiocchi.it/)
+	
+[B&B Piazza Garibaldi](http://www.piazzagaribaldi11.it/)
+	
+[B&B Smile](http://www.bedbreakfastsmile.it/it/)
+	
+[B&B Vecchio olmo](http://www.bedebreakfastalvecchioolmo.com)
+
+[CEFPAS](http://www.cefpas.it) (SIAMO IN ATTESA DI PREZZI IN CONVENZIONE)
+Via Giuseppe Mulè, 1 - 93100 |
+37.490710 14.028829
+- singola > 1 notte = 35,00 euro (+IVA)
+- doppia > 1 notte = 49,00 euro (+IVA)
+
 
 ## **Alcune note sulla città**
 
 [**Caltanissetta**](https://it.wikipedia.org/wiki/Caltanissetta) è una cittadina di quasi 65.000 abitanti, capoluogo dell'omonima (ex)provincia, situata nella Sicilia centrale. 
-La città era nota fino al secolo scorso per le attività minerarie (è stata a lungo capitale mondiale dell'estrazione dello zolfo), per il fervore intellettuale (umanisti come Rosso di San Secondo, Sciascia, Brancati, Consolo ed altri, residenti o di passaggio, animavano le conversazioni cittadine) e per alcune produzioni gastronomiche artigianali di pregio, quali il Torrone. Ecco, questo lo abbiamo ancora :) _tranquilli, questo lo tolgo_
+La città era nota fino al secolo scorso per le attività minerarie (è stata a lungo capitale mondiale dell'estrazione dello zolfo), per il fervore intellettuale (umanisti come Rosso di San Secondo, Sciascia, Brancati, Consolo ed altri, residenti o di passaggio, animavano le conversazioni cittadine) e per alcune produzioni gastronomiche artigianali di pregio, quali il Torrone.  
+Alcuni collegamenti utili per chi vorrà approfondire la conoscenza della città:
+
 
 
