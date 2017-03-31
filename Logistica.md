@@ -48,12 +48,7 @@ Via Luisa Moncada, 18 - 93100 |
 - singola > 1 notte = € 39 | 3 notti=€ 37
 - doppia > 1 notte = € 59 | 3 notti=€ 57
 
-[Hotel Antichi Ricordi](http://www.antichiricordi.com)
-Via Villaglori, 5 - 93100 (_in centro storico_) | 
-37.487696 14.061979	
 
-- singola > 1 notte = € ... | 3 notti=€ ...
-- doppia > 1 notte = € ... | 3 notti=€ ...
 
 [B&B Palazzo Cosentino](http://www.palazzocosentino.it)
 Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) | 
@@ -84,6 +79,9 @@ Via Giuseppe Mulè, 1 - 93100 |
 - doppia > 1 notte = 49,00 euro (+IVA)
 
 (Con il CEFPAS è allo studio un'ipotesi di convenzione. In caso di esito positivo, i prezzi di cui sopra subiranno una diminuizione)
+
+[Hotel Antichi Ricordi](http://www.antichiricordi.com) - Via Villaglori, 5 - 93100 (_in centro storico_) | 
+37.487696 14.061979	
 
 [B&B Villa Fiocchi](http://www.villa-fiocchi.it/) - Via Camillo Benso Conte di Cavour, 112 | 37.488533, 14.058754
 	
