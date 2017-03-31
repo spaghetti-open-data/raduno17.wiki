@@ -76,19 +76,23 @@ Piazza Marconi, 9 - 93100 (_in centro storico_) |
 - doppia > 1 notte = € 40 | 3 notti=€ 50
 - quadrupla > 1 notte = € 90 | 3 notti=€ 80
 
-[B&B Villa Fiocchi](http://www.villa-fiocchi.it/)
-	
-[B&B Piazza Garibaldi](http://www.piazzagaribaldi11.it/)
-	
-[B&B Smile](http://www.bedbreakfastsmile.it/it/)
-	
-[B&B Vecchio olmo](http://www.bedebreakfastalvecchioolmo.com)
 
-[CEFPAS](http://www.cefpas.it) (SIAMO IN ATTESA DI PREZZI IN CONVENZIONE)
+[CEFPAS](http://www.cefpas.it)
 Via Giuseppe Mulè, 1 - 93100 |
 37.490710 14.028829
 - singola > 1 notte = 35,00 euro (+IVA)
 - doppia > 1 notte = 49,00 euro (+IVA)
+
+(Con il CEFPAS è allo studio un'ipotesi di convenzione. In caso di esito positivo, i prezzi di cui sopra subiranno una diminuizione)
+
+[B&B Villa Fiocchi](http://www.villa-fiocchi.it/) - Via Camillo Benso Conte di Cavour, 112 | 37.488533, 14.058754
+	
+[B&B Piazza Garibaldi](http://www.piazzagaribaldi11.it/) - Piazza Garibaldi, 16 | 37.48927, 14.063167
+
+[B&B Smile](http://www.bedbreakfastsmile.it/it/) - Corso Umberto I, 210 | 37.488216, 14.062928
+	
+[B&B Vecchio olmo](http://www.bedebreakfastalvecchioolmo.com) - Piazza G. marconi, 6 | 37.489572, 14,059934
+
 
 
 ## **Alcune note sulla città**
