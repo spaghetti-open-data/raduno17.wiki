@@ -58,10 +58,6 @@ Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) |
 - matrimoniale uso doppia > 1 notte = € 60 | 3 notti=€ 150
 - matrimoniale uso tripla (lettino o divano letto) > 1 notte = € 80 | 3 notti= € 210
 
-[B&B Palazzo Ajala](http://www.palazzoajala.it/) 
-Corso Umberto I, 229 - 93100 (_in centro storico_)| 
-37,488235 14,062756
-
 
 [B&B Thule](http://www.bbthule.com/)
 Piazza Marconi, 9 - 93100 (_in centro storico_) |
@@ -80,6 +76,10 @@ Via Giuseppe Mulè, 1 - 93100 |
 
 **(Con il CEFPAS è allo studio un'ipotesi di convenzione. In caso di esito positivo, i prezzi di cui sopra subiranno una diminuizione)**
 
+[B&B Palazzo Ajala](http://www.palazzoajala.it/) 
+Corso Umberto I, 229 - 93100 (_in centro storico_)| 
+37,488235 14,062756
+
 [Hotel Antichi Ricordi](http://www.antichiricordi.com) - Via Villaglori, 5 - 93100 (_in centro storico_) | 
 37.487696 14.061979	
 
@@ -89,7 +89,7 @@ Via Giuseppe Mulè, 1 - 93100 |
 
 [B&B Smile](http://www.bedbreakfastsmile.it/it/) - Corso Umberto I, 210 | 37.488216, 14.062928
 	
-[B&B Vecchio olmo](http://www.bedebreakfastalvecchioolmo.com) - Piazza G. marconi, 6 | 37.489572, 14,059934
+[B&B Vecchio olmo](http://www.bedebreakfastalvecchioolmo.com) - Piazza G. Marconi, 6 | 37.489572, 14,059934
 
 
 
@@ -97,7 +97,8 @@ Via Giuseppe Mulè, 1 - 93100 |
 
 [**Caltanissetta**](https://it.wikipedia.org/wiki/Caltanissetta) è una cittadina di quasi 65.000 abitanti, capoluogo dell'omonima (ex)provincia, situata nella Sicilia centrale. 
 La città era nota fino al secolo scorso per le attività minerarie (è stata a lungo capitale mondiale dell'estrazione dello zolfo), per il fervore intellettuale (umanisti come Rosso di San Secondo, Sciascia, Brancati, Consolo ed altri, residenti o di passaggio, animavano le conversazioni cittadine) e per alcune produzioni gastronomiche artigianali di pregio, quali il Torrone.  
-Alcuni collegamenti utili per chi vorrà approfondire la conoscenza della città:
+
+****Alcuni collegamenti utili per chi vorrà approfondire la conoscenza della città****:
 - https://it.wikipedia.org/wiki/Caltanissetta
 - http://piccolaatene.altervista.org/piccola-atene
 
