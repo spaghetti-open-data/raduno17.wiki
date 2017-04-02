@@ -1,6 +1,6 @@
 ## **Intro**
 
-OpenDataFest si svolgerà in prevalenza presso due sedi principali della città di Caltanissetta. 
+**OpenDataFest** si svolgerà in prevalenza presso due sedi principali della città di Caltanissetta. 
 Entrambe le sedi sono servite dalle linee del trasporto pubblico locale che le collega al capolinea delle autolinee provenienti da tutta la Sicilia. 
 
 La sede inaugurale prevista, dove ci si intratterrà la mattina del 2 giugno, è il [Centro culturale polivalente "M. Abbate"](https://www.comune.caltanissetta.it/ufficio-cultura/centro-culturale-polivalente-michele-abbate.html). L'altra sede è presso il [CEFPAS](http://www.cefpas.it), dove si terranno tutte le altre attività in programma e dove sarà possibile anche pernottare. 
@@ -17,7 +17,7 @@ Località molto gradevoli e raggiungibili entro i 40/50min di auto/pullman sono 
 
 Per chi arriva da fuori Sicilia, la migliore combinazione prezzo/durata/comodità si trova generalmente atterrando a Catania. E' possibile comunque utilizzare gli aeroporti di Palermo e, ultimamente, Comiso (le cui possibilità di collegamento diretto con Caltanissetta, però, non conosciamo ancora).
 
-_Da Catania_
+_Da Catania:_
 
 Caltanissetta dista dall'aeroporto di Catania quasi 100 km, percorribili in
 -	circa  1 ora di autostrada, noleggiando un auto
@@ -25,7 +25,7 @@ Caltanissetta dista dall'aeroporto di Catania quasi 100 km, percorribili in
 
 
 
-_Da Palermo_
+_Da Palermo:_
 
 L'aeroporto di Palermo dista circa 160 km, percorribili in
 -	circa 2h, noleggiando un'[auto in aeroporto](http://www.aeroporto.net/palermo/come-arrivare-a-palermo.asp) 
@@ -33,7 +33,7 @@ L'aeroporto di Palermo dista circa 160 km, percorribili in
 	
 
 
-_Da Comiso_
+_Da Comiso:_
 
 Circa 1h 45', noleggiando un'[auto in aeroporto](http://www.aeroportodicomiso.eu/it/come-arrivare-it/noleggio-auto-it)
 
@@ -78,7 +78,7 @@ Via Giuseppe Mulè, 1 - 93100 |
 - singola > 1 notte = 35,00 euro (+IVA)
 - doppia > 1 notte = 49,00 euro (+IVA)
 
-(Con il CEFPAS è allo studio un'ipotesi di convenzione. In caso di esito positivo, i prezzi di cui sopra subiranno una diminuizione)
+**(Con il CEFPAS è allo studio un'ipotesi di convenzione. In caso di esito positivo, i prezzi di cui sopra subiranno una diminuizione)**
 
 [Hotel Antichi Ricordi](http://www.antichiricordi.com) - Via Villaglori, 5 - 93100 (_in centro storico_) | 
 37.487696 14.061979	
@@ -98,6 +98,8 @@ Via Giuseppe Mulè, 1 - 93100 |
 [**Caltanissetta**](https://it.wikipedia.org/wiki/Caltanissetta) è una cittadina di quasi 65.000 abitanti, capoluogo dell'omonima (ex)provincia, situata nella Sicilia centrale. 
 La città era nota fino al secolo scorso per le attività minerarie (è stata a lungo capitale mondiale dell'estrazione dello zolfo), per il fervore intellettuale (umanisti come Rosso di San Secondo, Sciascia, Brancati, Consolo ed altri, residenti o di passaggio, animavano le conversazioni cittadine) e per alcune produzioni gastronomiche artigianali di pregio, quali il Torrone.  
 Alcuni collegamenti utili per chi vorrà approfondire la conoscenza della città:
+- https://it.wikipedia.org/wiki/Caltanissetta
+- http://piccolaatene.altervista.org/piccola-atene
 
 
 
