@@ -1,14 +1,15 @@
 ## **Intro**
 
-**OpenDataFest** si svolgerà in prevalenza presso due sedi principali della città di Caltanissetta. 
-Entrambe le sedi sono servite dalle linee del trasporto pubblico locale che le collega al capolinea delle autolinee provenienti da tutta la Sicilia. 
+**OpenDataFest** si svolgerà in prevalenza presso due sedi principali nella città di **Caltanissetta**. 
+Entrambe le sedi sono servite dalle linee del trasporto pubblico locale che le collega anche al capolinea delle autolinee provenienti da tutta la Sicilia. 
 
-La sede inaugurale prevista, dove ci si intratterrà la mattina del 2 giugno, è il [Centro culturale polivalente "M. Abbate"](https://www.comune.caltanissetta.it/ufficio-cultura/centro-culturale-polivalente-michele-abbate.html). L'altra sede è presso il [CEFPAS](http://www.cefpas.it), dove si terranno tutte le altre attività in programma e dove sarà possibile anche pernottare. 
+La sede inaugurale prevista, dove ci si intratterrà la mattina del 2 giugno, è il [Centro culturale polivalente "M. Abbate"](https://www.comune.caltanissetta.it/ufficio-cultura/centro-culturale-polivalente-michele-abbate.html). L'altra sede si trova presso il [CEFPAS](http://www.cefpas.it), dove si terranno tutte le altre attività in programma e dove sarà possibile anche pernottare. 
 Per altre possibilità di pernottamento indichiamo, poi, alcune sistemazioni localizzate soprattutto in centro storico.
 
 La città è piccola e tutto è a portata di mano. Le serate di giugno si trascorrono in strada e per localini, prevalentemente in centro storico.
 
-Località molto gradevoli e raggiungibili entro i 40/50min di auto/pullman sono sicuramente la Valle dei templi, la Scala dei turchi, Cefalù, paesi delle Madonie, la Villa del Casale (Piazza Armerina).
+Avendo dell'altro tempo a disposizione, in città sarebbe d'obbligo una visita al [Museo mineralogico](https://www.google.it/search?q=valle+dei+templi&client=opera&hs=PAS&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjOyYq6tIbTAhXDXiwKHbl6D68Q_AUICCgB&biw=1366&bih=670#tbm=isch&q=museo+mineralogico+caltanissetta&*).
+Nei dintorni, tra le località molto gradevoli e raggiungibili entro i 40/50min di auto/pullman segnaliamo sicuramente la [Valle dei templi](https://www.google.it/search?q=valle+dei+templi&client=opera&hs=PAS&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjOyYq6tIbTAhXDXiwKHbl6D68Q_AUICCgB&biw=1366&bih=670), la [Scala dei turchi](https://www.google.it/search?q=valle+dei+templi&client=opera&hs=PAS&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjOyYq6tIbTAhXDXiwKHbl6D68Q_AUICCgB&biw=1366&bih=670#tbm=isch&q=scala+dei+turchi&*), [Cefalù](https://www.google.it/search?q=valle+dei+templi&client=opera&hs=PAS&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjOyYq6tIbTAhXDXiwKHbl6D68Q_AUICCgB&biw=1366&bih=670#tbm=isch&q=cefal%C3%B9&*), diversi [paesi e borghi delle Madonie](https://www.google.it/search?q=valle+dei+templi&client=opera&hs=PAS&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjOyYq6tIbTAhXDXiwKHbl6D68Q_AUICCgB&biw=1366&bih=670#tbm=isch&q=paesi+e+borghi+delle+Madonie&*), la [Villa del Casale](https://www.google.it/search?q=valle+dei+templi&client=opera&hs=PAS&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjOyYq6tIbTAhXDXiwKHbl6D68Q_AUICCgB&biw=1366&bih=670#tbm=isch&q=Villa+del+Casale&*) (Piazza Armerina).
 
 
 
@@ -101,6 +102,4 @@ La città era nota fino al secolo scorso per le attività minerarie (è stata a 
 ****Alcuni collegamenti utili per chi vorrà approfondire la conoscenza della città****:
 - https://it.wikipedia.org/wiki/Caltanissetta
 - http://piccolaatene.altervista.org/piccola-atene
-
-
 
