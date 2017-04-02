@@ -45,8 +45,8 @@ Per i pernottamenti, segnaliamo alcune possibili sistemazioni (ad alcuni degli o
 Via Luisa Moncada, 18 - 93100 | 
 37.490811 14.051044	
 
-- singola > 1 notte = € 39 | 3 notti=€ 37
-- doppia > 1 notte = € 59 | 3 notti=€ 57
+- singola > 1 notte = € 39,00 | 3 notti = € 3x37,00 = € 111,00
+- doppia > 1 notte = € 59,00 | 3 notti = € 3x57,00 = € 171,00 
 
 
 
@@ -54,18 +54,18 @@ Via Luisa Moncada, 18 - 93100 |
 Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) | 
 37.4905961,14.058019
 
-- matrimoniale uso singola > 1 notte = € 35 | 3 notti=€ 30
-- matrimoniale uso doppia > 1 notte = € 60 | 3 notti=€ 150
-- matrimoniale uso tripla (lettino o divano letto) > 1 notte = € 80 | 3 notti= € 210
+- matrimoniale uso singola > 1 notte = € 35,00 | 3 notti = € 3x30,00 = € 90,00
+- matrimoniale uso doppia > 1 notte = € 60,00 | 3 notti = € 3x50,00 = € 150,00
+- matrimoniale uso tripla (lettino o divano letto) > 1 notte = € 80,00 | 3 notti = € 3x70 = € 210,00
 
 
 [B&B Thule](http://www.bbthule.com/)
 Piazza Marconi, 9 - 93100 (_in centro storico_) |
 37.489715 14.059991
 
-- singola > 1 notte = € 50 | 3 notti=€ 60
-- doppia > 1 notte = € 40 | 3 notti=€ 50
-- quadrupla > 1 notte = € 90 | 3 notti=€ 80
+- singola > 1 notte = € 50,00 | 3 notti = € 3x40,00 = € 120,00
+- doppia > 1 notte = € 60,00 | 3 notti = € 3x50,00 = € 150,00
+- quadrupla > 1 notte = € 90,00 | 3 notti = € 3x80,00 = € 240,00
 
 
 [CEFPAS](http://www.cefpas.it)
