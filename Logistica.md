@@ -39,7 +39,7 @@ Circa 1h 45', noleggiando un'[auto in aeroporto](http://www.aeroportodicomiso.eu
 
 ## **Dove dormire**
 
-Per i pernottamenti, segnaliamo alcune possibili sistemazioni (parte di questi operatori hanno proposto offerte in convenzione per tutta la durata di OpenDataFest) e le possibilità offerte dalla sede del CEFPAS, dove si svolgeranno prevalentemente le attività:
+Per i pernottamenti, segnaliamo alcune possibili sistemazioni (ad alcuni degli operatori indicati abbiamo chiesto delle offerte in convenzione per tutta la durata di OpenDataFest) e le possibilità offerte dalla sede del CEFPAS, dove si svolgeranno prevalentemente le attività:
 
 [B&B A casa di amici](http://beb-acasadiamici.it/)
 Via Luisa Moncada, 18 - 93100 | 
@@ -91,7 +91,7 @@ Corso Umberto I, 229 - 93100 (_in centro storico_)|
 	
 [B&B Vecchio olmo](http://www.bedebreakfastalvecchioolmo.com) - Piazza G. Marconi, 6 | 37.489572, 14,059934
 
-
+Per le altre possibilità, [Bed-and-breakfast.it](https://www.bed-and-breakfast.it/it/caltanissetta?q=Caltanissetta%2C%20Sicilia&tiporicerca=citta&idelemento=737) e [Tripadvisor](https://www.tripadvisor.it/Tourism-g194706-Caltanissetta_Province_of_Caltanissetta_Sicily-Vacations.html)
 
 ## **Alcune note sulla città**
 
