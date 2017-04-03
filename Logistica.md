@@ -41,15 +41,6 @@ Circa 1h 45', noleggiando un'[auto in aeroporto](http://www.aeroportodicomiso.eu
 
 Per i pernottamenti, segnaliamo alcune possibili sistemazioni (ad alcuni degli operatori indicati abbiamo chiesto delle offerte in convenzione per tutta la durata di OpenDataFest) e le possibilità offerte dalla sede del CEFPAS, dove si svolgeranno prevalentemente le attività:
 
-[B&B A casa di amici](http://beb-acasadiamici.it/)
-Via Luisa Moncada, 18 - 93100 | 
-37.490811 14.051044	
-
-- singola > 1 notte = € 39,00 | 3 notti = € 3x37,00 = € 111,00
-- doppia > 1 notte = € 59,00 | 3 notti = € 3x57,00 = € 171,00 
-
-
-
 [B&B Palazzo Cosentino](http://www.palazzocosentino.it)
 Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) | 
 37.4905961,14.058019
@@ -59,13 +50,12 @@ Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) |
 - matrimoniale uso tripla (lettino o divano letto) > 1 notte = € 80,00 | 3 notti = € 3x70 = € 210,00
 
 
-[B&B Thule](http://www.bbthule.com/)
-Piazza Marconi, 9 - 93100 (_in centro storico_) |
-37.489715 14.059991
+[B&B A casa di amici](http://beb-acasadiamici.it/)
+Via Luisa Moncada, 18 - 93100 | 
+37.490811 14.051044	
 
-- singola > 1 notte = € 50,00 | 3 notti = € 3x40,00 = € 120,00
-- doppia > 1 notte = € 60,00 | 3 notti = € 3x50,00 = € 150,00
-- quadrupla > 1 notte = € 90,00 | 3 notti = € 3x80,00 = € 240,00
+- singola > 1 notte = € 39,00 | 3 notti = € 3x37,00 = € 111,00
+- doppia > 1 notte = € 59,00 | 3 notti = € 3x57,00 = € 171,00 
 
 
 [CEFPAS](http://www.cefpas.it)
@@ -75,6 +65,10 @@ Via Giuseppe Mulè, 1 - 93100 |
 - doppia > 1 notte = 49,00 euro (+IVA)
 
 **(Con il CEFPAS è allo studio un'ipotesi di convenzione. In caso di esito positivo, i prezzi di cui sopra subiranno una diminuizione)**
+
+[B&B Thule](http://www.bbthule.com/)
+Piazza Marconi, 9 - 93100 (_in centro storico_) |
+37.489715 14.059991
 
 [B&B Palazzo Ajala](http://www.palazzoajala.it/) 
 Corso Umberto I, 229 - 93100 (_in centro storico_)| 
