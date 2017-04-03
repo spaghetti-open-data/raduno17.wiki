@@ -39,7 +39,7 @@ Circa 1h 45', noleggiando un'[auto in aeroporto](http://www.aeroportodicomiso.eu
 
 ## **Dove dormire**
 
-Per i pernottamenti, segnaliamo alcune possibili sistemazioni (ad alcuni degli operatori indicati abbiamo chiesto delle offerte in convenzione per tutta la durata di OpenDataFest) e le possibilità offerte dalla sede del CEFPAS, dove si svolgeranno prevalentemente le attività:
+Per i pernottamenti, segnaliamo alcune possibili sistemazioni (ad alcuni operatori abbiamo chiesto delle offerte in convenzione per tutta la durata di OpenDataFest) e le possibilità offerte dalla sede del CEFPAS, dove si svolgeranno prevalentemente le attività:
 
 [B&B Palazzo Cosentino](http://www.palazzocosentino.it)
 Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) | 
@@ -49,14 +49,16 @@ Via Camillo Benso Conte di Cavour, 4 - 93100 (_in centro storico_) |
 - matrimoniale uso doppia > 1 notte = € 60,00 | 3 notti = € 3x50,00 = € 150,00
 - matrimoniale uso tripla (lettino o divano letto) > 1 notte = € 80,00 | 3 notti = € 3x70 = € 210,00
 
+_salvo disponibilità_
 
 [B&B A casa di amici](http://beb-acasadiamici.it/)
 Via Luisa Moncada, 18 - 93100 | 
 37.490811 14.051044	
 
 - singola > 1 notte = € 39,00 | 3 notti = € 3x37,00 = € 111,00
-- doppia > 1 notte = € 59,00 | 3 notti = € 3x57,00 = € 171,00 
-
+- doppia > 1 notte = € 59,00 | 3 notti = € 3x57,00 = € 171,00
+ 
+_salvo disponibilità_
 
 [CEFPAS](http://www.cefpas.it)
 Via Giuseppe Mulè, 1 - 93100 |
