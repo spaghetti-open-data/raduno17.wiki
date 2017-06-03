@@ -6,6 +6,6 @@ Il programma del raduno [http://opendatafest.it/#programma](http://opendatafest.
 ### Sala A
 
 ### Sala B
-1. Matteo Brunati - [Non fidarsi più dell'ennesima agenda: servono uno o più progetti di civic hacking](gitpitch.com/dagoneye/civic-hacking-andiamo-oltre-lagenda)
+1. Matteo Brunati - [Non fidarsi più dell'ennesima agenda: servono uno o più progetti di civic hacking](https://gitpitch.com/dagoneye/civic-hacking-andiamo-oltre-lagenda)
 
 ### Sala C
