@@ -1,6 +1,6 @@
 ## Materiali mostrati al raduno
 
-
+Ecco i [materiali presentati al raduno OpenDataFest](https://github.com/spaghetti-open-data/raduno17/wiki/Materiali-mostrati-al-raduno).
 
 ## Come iscriversi
 
